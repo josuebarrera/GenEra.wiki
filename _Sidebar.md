@@ -1,6 +1,6 @@
 # Contents
 * [Home](https://github.com/josuebarrera/GenEra/wiki)
-* [Installing GenEra](https://github.com/josuebarrera/GenEra/wiki/Installing-GenEra)
+  * [Installing GenEra](https://github.com/josuebarrera/GenEra/wiki/Installing-GenEra)
 * [Setting up the database(s)](https://github.com/josuebarrera/GenEra/wiki/Setting-up-the-database(s))
 * [Running GenEra](https://github.com/josuebarrera/GenEra/wiki/Running-GenEra)
 * [GenEra output](https://github.com/josuebarrera/GenEra/wiki/GenEra-output)
