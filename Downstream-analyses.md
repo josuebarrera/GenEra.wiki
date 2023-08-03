@@ -19,4 +19,19 @@ The [`myTAI`](https://github.com/HajkD/myTAI) package aims to provide a standard
     Phylostratum = rank,
     GeneID = `#gene`
   )
+
+# Then `myTAI::MatchMap()` can be used to create the PES object for downstream analysis, 
+# given that the user has a gene expression matrix, i.e. `[TAXID].ExpressionMatrix`
+
+[TAXID].PES <- 
+  myTAI::MatchMap(
+    [TAXID].PhyloMap, 
+    [TAXID].ExpressionMatrix, 
+    remove.duplicates = FALSE, 
+    accumulate = NULL)
+
+# To plot the TAI pattern
+
+myTAI::PlotSignature(
+  tidyr::drop_na([TAXID].PES))
 ```
