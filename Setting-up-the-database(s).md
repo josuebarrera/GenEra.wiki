@@ -27,8 +27,7 @@ diamond makedb \
  --db nr \
  --taxonmap prot.accession2taxid \
  --taxonnodes taxdump/nodes.dmp \
- --taxonnames taxdump/names.dmp \
- --memory-limit 100
+ --taxonnames taxdump/names.dmp
 ```
 You can eliminate “prot.accession2taxid”, but keep the taxdump, as GenEra will use it later on.
 
