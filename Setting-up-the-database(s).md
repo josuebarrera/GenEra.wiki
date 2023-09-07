@@ -29,6 +29,7 @@ diamond makedb \
  --taxonnodes taxdump/nodes.dmp \
  --taxonnames taxdump/names.dmp
 ```
+Congrats, you should now have the output file `nr.dmnd`!
 You can eliminate “prot.accession2taxid”, but keep the taxdump, as GenEra will use it later on.
 
 ## Foldseek database setup
