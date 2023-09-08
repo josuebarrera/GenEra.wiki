@@ -9,7 +9,7 @@ Welcome to the `GenEra` wiki! Here we detail how to install, run and explore the
 
 `GenEra` is an easy-to-use and highly customizable command-line tool that estimates gene-family founder events (i.e., the age of the last common ancestor of protein-coding gene families) through the reimplementation of genomic phylostratigraphy ([Domazet-Lošo et al., 2007](https://www.sciencedirect.com/science/article/pii/S0168952507002995)). `GenEra` takes advantage of [DIAMOND](https://github.com/bbuchfink/diamond "DIAMOND")’s speed and sensitivity to search for homolog genes throughout the entire NR database, and combines these results with the [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy "NCBI Taxonomy") to assign an origination date for each gene and gene family in a query species. `GenEra` can also incorporate protein data from external sources to enrich the analysis, it can search for proteins within nucleotide data (i.e., genome/transcriptome assemblies) using [MMseqs2](https://github.com/soedinglab/MMseqs2 "MMseqs2") to improve the classification of orphan genes, and it calculates a taxonomic representativeness score to assess the reliability of assigning a gene to a specific age. Additionally, `GenEra` can calculate homology detection failure probabilities using [abSENSE](https://github.com/caraweisman/abSENSE "abSENSE") to help distinguish fast-evolving genes from high-confidence gene-family founder events. 
 
-As of v1.1.0, users can now use [Foldseek](https://github.com/steineggerlab/foldseek "Foldseek") to search protein structural predictions against the [AlphaFold DB](https://alphafold.ebi.ac.uk/ "AlphaFold DB") for fast and sensitive structural alignments. Alternatively, the user can choose to perform a reassessment of gene ages by running [JackHMMER](http://hmmer.org/ "JackHMMER") on top of DIAMOND (be aware, this additional step significantly slows down the analysis).
+As of v1.1.0, users can now use [Foldseek](https://github.com/steineggerlab/foldseek "Foldseek") to search protein structural predictions against the [AlphaFold DB](https://alphafold.ebi.ac.uk/ "AlphaFold DB") for fast and sensitive structural alignments. Alternatively, the user can choose to perform a reassessment of gene ages by running [JackHMMER](http://hmmer.org/ "JackHMMER") on top of DIAMOND (be aware, that this additional step significantly slows down the analysis).
 
 ## Dependencies
 
@@ -51,6 +51,11 @@ doi: https://doi.org/10.1101/2022.11.24.517862
 
 Single-cell atlases of two lophotrochozoan larvae highlight their complex evolutionary histories
 Laura Piovani, Daniel J. Leite, Luis Alfonso Yañez Guerra, Fraser Simpson, Jacob M. Musser, Irepan Salvador-Martínez, Ferdinand Marlétaz, Gáspár Jékely, Maximilian J. Telford
-bioRxiv 2023.01.04.522730;
-doi: https://doi.org/10.1101/2023.01.04.522730
+Science Advances 2023, Volume 9, Issue 31, eadg6034;
+doi: https://doi.org/10.1126/sciadv.adg6034
+
+Genome evolution in plants and the origins of innovation
+James W. Clark
+New Phytologist 2023, early view;
+doi:  https://doi.org/10.1111/nph.19242
 ```
