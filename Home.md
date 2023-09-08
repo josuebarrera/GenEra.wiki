@@ -57,5 +57,5 @@ doi: https://doi.org/10.1126/sciadv.adg6034
 Genome evolution in plants and the origins of innovation
 James W. Clark
 New Phytologist 2023, early view;
-doi:  https://doi.org/10.1111/nph.19242
+doi: https://doi.org/10.1111/nph.19242
 ```
