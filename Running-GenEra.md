@@ -56,6 +56,10 @@ awk -F'"' -v OFS='' '{ for (i=2; i<=NF; i+=2) gsub(",", "", $i) } 1' ncbi_lineag
 ```
 ### The user can also incorporate five other inputs, which are optional but can potentially improve the final age assignment:
 
+-  `-v` &nbsp;&nbsp;&nbsp; List with protein FASTA files to perform an infraspecies-level analysis against the query proteome (_e.g.,_ different strains or subspecies that do not have a NCBI Taxonomy ID). This parameter is particularly useful for detecting candidate _de novo_ genes that emerged recently. The user can give GenEra a precomputed phylogeny with `-z` or let GenEra automatically estimate the evolutionary relationship between the listed proteomes using [OrthoFinder](https://github.com/davidemms/OrthoFinder). Make sure the file names are unique and recognizable. Also avoid including inner dots in the name of the FASTA files, as this may result in problems throughout the pipeline. 
+
+-  `-z` &nbsp;&nbsp;&nbsp; Precomputed phylogeny in NEWICK format for the infraspecies-level analysis. Use this option if you already know the evolutionary relationship of the genomes that you want to incorporate into the analysis. Make sure that the names in the phylogeny match the prefixes of the FASTA files that were listed with `-v`.
+
 -  `-a` &nbsp;&nbsp;&nbsp; Tab-delimited table with additional proteins to be included in the analysis __(only compatible when using FASTA sequences as input)__. This option is particularly useful if the user wants to include proteins from species that are absent from the nr database, such as newly annotated genomes or transcriptomes. It can also help fill the gaps of phylostrata that would otherwise be collapsed due to lack of available genomes in the database. Importantly, each protein in this custom dataset should have unique identifiers, otherwise GenEra will not work properly during the taxonomic assignment of the Diamond hits. The table format consists of the location of one protein FASTA file for each species in the first column and the NCBI taxonomy ID of that species in the second column:
 
 		/path/to/species_1.fasta	taxid_1
