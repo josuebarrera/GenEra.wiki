@@ -16,13 +16,11 @@ docker run --rm -v $(pwd):/working-dir -w /working-dir josuebarrera/genera genEr
 
 ## Conda installation
 
-__NOTE: We will release a single-command conda installation soon!!!__
-
-For a manual [conda](https://docs.conda.io/en/latest/ "conda") installation, copy and paste this in your terminal:
+For a manual [conda](https://docs.conda.io/en/latest/ "conda") installation, copy and paste this into your terminal:
 
 ```console
 git clone https://github.com/josuebarrera/GenEra.git && cd GenEra
-chmod +x genEra && chmod +x Erassignment && chmod +x hmmEra
+chmod +x genEra && chmod +x Erassignment && chmod +x hmmEra && chmod +x tree2ncbitax
 git clone https://github.com/caraweisman/abSENSE.git && mv abSENSE/Run_abSENSE.py . && chmod +x Run_abSENSE.py
 conda create -n genEra python=3.7
 conda activate genEra
@@ -36,7 +34,9 @@ conda install -c bioconda r-seqinr
 conda install -c bioconda r-optparse
 conda install -c bioconda r-bio3d
 conda install -c r r-tidyverse
-CONDABIN=$(which ncbitax2lin | sed 's/ncbitax2lin//g') && mv genEra ${CONDABIN} && mv Erassignment ${CONDABIN} && mv Run_abSENSE.py ${CONDABIN} && mv hmmEra ${CONDABIN}
+conda install -c bioconda r-phytools
+conda install -c bioconda orthofinder
+CONDABIN=$(which ncbitax2lin | sed 's/ncbitax2lin//g') && mv genEra ${CONDABIN} && mv Erassignment ${CONDABIN} && mv Run_abSENSE.py ${CONDABIN} && mv hmmEra ${CONDABIN} && mv tree2ncbitax ${CONDABIN}
 ```
 
 Once you finished, you can test whether genEra was installed correctly by running:
