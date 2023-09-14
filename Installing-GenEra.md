@@ -20,7 +20,7 @@ For a manual [conda](https://docs.conda.io/en/latest/ "conda") installation, cop
 
 ```console
 git clone https://github.com/josuebarrera/GenEra.git && cd GenEra
-chmod +x genEra && chmod +x Erassignment && chmod +x hmmEra && chmod +x tree2ncbitax
+chmod +x genEra && chmod +x Erassignment && chmod +x hmmEra && chmod +x tree2ncbitax && chmod +x FASTSTEP3R
 git clone https://github.com/caraweisman/abSENSE.git && mv abSENSE/Run_abSENSE.py . && chmod +x Run_abSENSE.py
 conda create -n genEra python=3.7
 conda activate genEra
@@ -36,7 +36,7 @@ conda install -c bioconda r-bio3d
 conda install -c r r-tidyverse
 conda install -c bioconda r-phytools
 conda install -c bioconda orthofinder
-CONDABIN=$(which ncbitax2lin | sed 's/ncbitax2lin//g') && mv genEra ${CONDABIN} && mv Erassignment ${CONDABIN} && mv Run_abSENSE.py ${CONDABIN} && mv hmmEra ${CONDABIN} && mv tree2ncbitax ${CONDABIN}
+CONDABIN=$(which ncbitax2lin | sed 's/ncbitax2lin//g') && mv genEra ${CONDABIN} && mv Erassignment ${CONDABIN} && mv Run_abSENSE.py ${CONDABIN} && mv hmmEra ${CONDABIN} && mv tree2ncbitax ${CONDABIN} && mv FASTSTEP3R ${CONDABIN}
 ```
 
 Once you finished, you can test whether genEra was installed correctly by running:
