@@ -39,6 +39,9 @@ conda install -c bioconda orthofinder
 CONDABIN=$(which ncbitax2lin | sed 's/ncbitax2lin//g') && mv genEra ${CONDABIN} && mv Erassignment ${CONDABIN} && mv Run_abSENSE.py ${CONDABIN} && mv hmmEra ${CONDABIN} && mv tree2ncbitax ${CONDABIN} && mv FASTSTEP3R ${CONDABIN}
 ```
 
+> [!NOTE]  
+> Double-check that the latest version of `diamond` is installed. If not, run `conda update -c bioconda -c conda-forge diamond`
+
 Once you finished, you can test whether genEra was installed correctly by running:
 
 ```console
