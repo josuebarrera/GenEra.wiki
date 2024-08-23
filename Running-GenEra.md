@@ -83,7 +83,7 @@ awk -F'"' -v OFS='' '{ for (i=2; i<=NF; i+=2) gsub(",", "", $i) } 1' ncbi_lineag
 library(ape)
 tree<-read.tree(file = "phylogenetic_tree.nwk")
 distances<-cophenetic.phylo(x = tree)
-write.table(distances,"pairwise_distances.tsv", row.names = TRUE, sep = "\t")
+write.table(distances,"pairwise_distances.tsv", row.names = TRUE, sep = "\t", quote = FALSE)
 ```
 &nbsp;&nbsp;&nbsp;&nbsp; Afterwards, the distance table should contain the species taxid in the first column and the distance in substitutions per site in the second column (NOTE that the query species is also included in the table, with an evolutionary distance of 0):
 
