@@ -1,8 +1,8 @@
 # Installation
 
-`GenEra` can be installed using [Docker](#docker-installation) or alternatively using [Conda](#conda-installation)
+`GenEra` can be installed using [Docker or Singularity](#docker-installation). Alternatively, `GenEra` can also be installed using [Conda](#conda-installation)
 
-## Docker installation
+## Docker and Singularity installation
 
 A [Docker image](https://hub.docker.com/r/josuebarrera/genera "docker image") can be pulled using the following command:
 
@@ -13,6 +13,11 @@ GenEra can then be used through Docker by running the following command:
 ```console
 docker run --rm -v $(pwd):/working-dir -w /working-dir josuebarrera/genera genEra -q [query_sequences.fasta] -t [query_taxid] -b [path/to/nr] -d [path/to/taxdump]
 ```
+Alternatively, the image can be converted to `.sif` format to run GenEra with Singularity: 
+```console
+singularity exec /path/to/genera_latest.sif genEra -q [query_sequences.fasta] -t [query_taxid] -b [path/to/nr] -d [path/to/taxdump]
+```
+
 
 ## Conda installation
 
