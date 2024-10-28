@@ -21,7 +21,7 @@ singularity exec /path/to/genera_latest.sif genEra -q [query_sequences.fasta] -t
 
 ## Conda installation
 
-GenEra can also be installed with [conda](https://docs.conda.io/en/latest/ "conda") using the following commands:
+GenEra can be installed with [conda](https://docs.conda.io/en/latest/ "conda") using the following commands:
 
 ```console
 conda create -n genEra python=3.7
