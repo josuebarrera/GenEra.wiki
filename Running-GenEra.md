@@ -32,7 +32,7 @@ genEra -Q [query_structure_directory] -t [query_taxid] -B [path/to/alphafoldDB] 
 
 ### Depending on which alignment method you want to use, you'll have to choose between these two input files:
 
--  `-q` &nbsp;&nbsp;&nbsp; A standard FASTA file containing all the protein sequences of your species of interest. Make sure all your sequence headers are unique and make sure to avoid regular expressions like `\t` or `\n` in the sequence headers, as these will interfere with the pipeline.
+-  `-q` &nbsp;&nbsp;&nbsp; A standard FASTA file containing all the protein sequences of your species of interest. Ensure all your sequence headers are unique and avoid overly verbose or complex headers (e.g., Phytozome-like sequence headers) with regular expressions like `\t` or `\n`, as these will interfere with the pipeline.
 
 -  `-Q` &nbsp;&nbsp;&nbsp; A directory containing all the protein structural predictions of your species of interest in PDB format. Make sure that all your PDB files have unique names and that they are uncompressed. Also make sure to avoid regular expressions like `\t` or `\n` in the PDB file names, as these will interfere with the pipeline.
 
