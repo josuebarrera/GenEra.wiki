@@ -26,14 +26,14 @@ GenEra can be installed with [conda](https://docs.conda.io/en/latest/ "conda") u
 ```console
 conda create -n genera
 conda activate genera
-conda install bioconda::genera
+conda install -c bioconda -c conda-forge genera
 ```
 Alternatively, the user can install GenEra using [mamba](https://github.com/mamba-org/mamba "mamba") or [micromamba](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html "micromamba"):
 
 ```console
-mamba create -n genera
-mamba activate genera
-mamba install -c conda-forge -c bioconda genera
+micromamba create -n genera
+micromamba activate genera
+micromamba install -c conda-forge -c bioconda genera
 ```
 
 > [!NOTE]  
